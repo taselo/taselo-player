@@ -1,0 +1,52 @@
+{
+  "name": "taselo-player",
+  "version": "0.1.0",
+  "description": "A video and audio player for any website: one <taselo-player> tag, playlists, chapters, subtitles, transcript, waveform, and a full script API. No dependencies.",
+  "keywords": [
+    "video player",
+    "audio player",
+    "html5 video",
+    "podcast player",
+    "playlist",
+    "web component",
+    "custom element",
+    "waveform",
+    "chapters",
+    "subtitles",
+    "plyr alternative"
+  ],
+  "homepage": "https://taselo.com/player",
+  "bugs": "https://github.com/taselo/taselo-player/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/taselo/taselo-player.git"
+  },
+  "license": "MIT",
+  "author": "Taselo (https://taselo.com)",
+  "main": "taselo-player.js",
+  "browser": "taselo-player.js",
+  "style": "taselo-player.css",
+  "types": "taselo-player.d.ts",
+  "unpkg": "taselo-player.min.js",
+  "jsdelivr": "taselo-player.min.js",
+  "exports": {
+    ".": {
+      "types": "./taselo-player.d.ts",
+      "default": "./taselo-player.js"
+    },
+    "./min": "./taselo-player.min.js",
+    "./taselo-player.css": "./taselo-player.css",
+    "./taselo-player.min.css": "./taselo-player.min.css",
+    "./package.json": "./package.json"
+  },
+  "sideEffects": true,
+  "files": [
+    "taselo-player.js",
+    "taselo-player.min.js",
+    "taselo-player.css",
+    "taselo-player.min.css",
+    "taselo-player.d.ts",
+    "README.md",
+    "LICENSE"
+  ]
+}
